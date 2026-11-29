@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicago Park Equity 2026 Dataset | Nur Lab</title>
+<meta name="description" content="Park records, budgets, crews, capital projects, programs, and Census counts for the Chicago Park District, linked park by park. How to request the data, how to cite it, and the rules for using it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nur Lab">
+<meta property="og:title" content="Chicago Park Equity 2026 Dataset | Nur Lab">
+<meta property="og:description" content="Park records, budgets, crews, capital projects, programs, and Census counts for the Chicago Park District, linked park by park. How to request the data, how to cite it, and the rules for using it.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<div style="background: #FFFFFF; color: #000000; font-family: 'Corundum Text Book', Georgia, serif; font-size: 18px; line-height: 1.55">
+
+<header style="background: #000000; color: #FFFFFF">
+<div style="position: relative; max-width: 1120px; margin: 0 auto; padding: 0 calc(clamp(16px, 4vw, 48px) + 64px) 0 clamp(16px, 4vw, 48px); box-sizing: border-box; min-height: 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 36px">
+<a href="index.html" aria-label="Nur Lab home" style="flex: none; display: inline-flex; align-items: center; min-height: 56px"><img src="assets/img/nur-lab-wordmark-white.svg" alt="" style="display: block; height: 19px; width: auto"></a>
+<nav aria-label="Primary" style="flex: 1 1 300px; min-width: 0; display: flex; flex-wrap: wrap; gap: 0 28px">
+<a href="index.html" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Home</a>
+<a href="index.html#research" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Research</a>
+<a href="index.html#report" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Reports</a>
+<a href="data.html" aria-current="page" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; border-bottom: 3px solid #FFFFFF; padding-top: 3px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Data</a>
+<a href="about.html" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">About</a>
+<a href="about.html#contact" style="display: inline-flex; align-items: center; box-sizing: border-box; min-height: 56px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Contact</a>
+</nav>
+<img src="assets/img/nur-lab-fan.svg" alt="" style="position: absolute; top: 13px; right: clamp(16px, 4vw, 48px); height: 30px; width: auto">
+</div>
+<div aria-hidden="true" style="display: flex; gap: 4px; height: 4px; background: #FFFFFF">
+<span style="flex: 1; background: #FFC81E"></span>
+<span style="flex: 1; background: #F26A1B"></span>
+<span style="flex: 1; background: #D6202F"></span>
+<span style="flex: 1; background: #6B2E8F"></span>
+<span style="flex: 1; background: #7DB928"></span>
+</div>
+</header>
+
+<main id="main">
+
+<section style="padding: clamp(36px, 5vw, 60px) 0 clamp(40px, 6vw, 72px)">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 36px 56px">
+<div style="flex: 999 1 460px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.4; letter-spacing: 0.17em; text-transform: uppercase">Data · Release 1.7.5</p>
+<h1 style="position: relative; margin: 14px 0 0; font-size: clamp(44px, 7vw, 84px); line-height: 1">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Chicago Park Equity 2026 Dataset</span>
+<span aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 0.04em 0.116em">
+<img src="assets/img/type-chicago-park-equity-black.svg" alt="" style="display: block; flex: none; width: 5.876em; max-width: 100%; height: auto">
+<img src="assets/img/type-2026-dataset-black.svg" alt="" style="display: block; flex: none; width: 4.004em; max-width: 100%; height: auto">
+</span>
+</h1>
+<p style="margin: 20px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: clamp(17px, 1.9vw, 21px); line-height: 1.4; color: #5A5A5A; max-width: 52ch">Park records, budgets, crews, capital projects, programs, and Census counts for the Chicago Park District, linked park by park.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#get" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 48px; padding: 0 24px; background: #000000; color: #FFFFFF; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none">Request Release 1.7.5</a>
+<a href="#cite" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 48px; padding: 0 24px; background: #FFFFFF; color: #000000; box-shadow: inset 0 0 0 2px #000000; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none">How to cite it</a>
+</div>
+</div>
+<dl style="flex: 1 1 320px; min-width: 0; margin: 0; border-top: 1px solid #D2D2D2">
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #D2D2D2">
+<dt style="flex: none; width: 104px; padding-top: 5px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 11px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Release</dt>
+<dd style="margin: 0; min-width: 0; font-size: 17px; line-height: 1.45">1.7.5, the distribution version</dd>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #D2D2D2">
+<dt style="flex: none; width: 104px; padding-top: 5px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 11px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Published</dt>
+<dd style="margin: 0; min-width: 0; font-size: 17px; line-height: 1.45">[RELEASE DATE]</dd>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #D2D2D2">
+<dt style="flex: none; width: 104px; padding-top: 5px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 11px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">DOI</dt>
+<dd style="margin: 0; min-width: 0; font-size: 17px; line-height: 1.45; overflow-wrap: anywhere"><a href="https://doi.org/10.7910/DVN/RQGCM9">10.7910/DVN/RQGCM9</a></dd>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #D2D2D2">
+<dt style="flex: none; width: 104px; padding-top: 5px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 11px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Access</dt>
+<dd style="margin: 0; min-width: 0; font-size: 17px; line-height: 1.45">Open to everyone who registers</dd>
+</div>
+<div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #D2D2D2">
+<dt style="flex: none; width: 104px; padding-top: 5px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 11px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Kept by</dt>
+<dd style="margin: 0; min-width: 0; font-size: 17px; line-height: 1.45">Nur Lab for the Study of the Civic Commons</dd>
+</div>
+</dl>
+</div>
+
+<div style="margin-top: clamp(32px, 5vw, 48px); border-left: 4px solid #FFC81E; padding: 4px 0 4px 21px; max-width: 820px">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">The short version</p>
+<ul style="list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; gap: 12px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 18px; height: 18px; margin-top: 5px; background: #FFC81E"></span>
+<span><a href="#dataset" style="font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700">What it holds.</a> The Park District&#8217;s 617 park records, linked to District records and Census counts.</span>
+</li>
+<li style="display: flex; gap: 12px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 18px; height: 18px; margin-top: 5px; background: #F26A1B"></span>
+<span><a href="#get" style="font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700">How to get it.</a> The data are open to those who register.</span>
+</li>
+<li style="display: flex; gap: 12px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 18px; height: 18px; margin-top: 5px; background: #D6202F"></span>
+<span><a href="#cite" style="font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700">How to cite it.</a> Give the release number and the DOI.</span>
+</li>
+<li style="display: flex; gap: 12px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 18px; height: 18px; margin-top: 5px; background: #7DB928"></span>
+<span><a href="#terms" style="font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700">The rules.</a> Use your real name and employer, keep the files with your project, and cite the release. Your registration is not private.</span>
+</li>
+<li style="display: flex; gap: 12px; align-items: flex-start">
+<span aria-hidden="true" style="flex: none; width: 18px; height: 18px; margin-top: 5px; background: #6B2E8F"></span>
+<span><a href="#requests" style="font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700">Questions and corrections.</a> Write to both addresses.</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="dataset">
+<div style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 34px clamp(16px, 4vw, 48px) 30px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 22px">
+<span aria-hidden="true" style="flex: none; width: 76px; height: 76px; background: #FFC81E; color: #000000; display: flex; align-items: center; justify-content: center; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 52px; line-height: 1">1</span>
+<div style="flex: 1 1 300px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Part 1 · The dataset</p>
+<h2 style="position: relative; margin: 8px 0 0; font-size: clamp(40px, 6vw, 68px); line-height: 1">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">What the Release Holds</span>
+<span aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 0.04em 0.116em">
+<img src="assets/img/type-what-the-white.svg" alt="" style="display: block; flex: none; width: 2.679em; max-width: 100%; height: auto">
+<img src="assets/img/type-release-holds-white.svg" alt="" style="display: block; flex: none; width: 4.039em; max-width: 100%; height: auto">
+</span>
+</h2>
+</div>
+<p style="flex-basis: 100%; margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: 19px; line-height: 1.35; max-width: 60ch">Release 1.7.5 links the Chicago Park District&#8217;s 617 park records to the District&#8217;s own records and to Census counts.</p>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 44px clamp(16px, 4vw, 48px) 64px; box-sizing: border-box">
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 560px; border-collapse: collapse; font-size: 16.5px; line-height: 1.45">
+<thead>
+<tr style="background: #000000; color: #FFFFFF">
+<th scope="col" style="text-align: left; padding: 10px 14px; width: 34%; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Record</th>
+<th scope="col" style="text-align: left; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">What the release holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Park records</th>
+<td style="vertical-align: top; padding: 10px 14px">617 records on the District&#8217;s canonical list, covering 8,869 listed acres</td>
+</tr>
+<tr style="background: #F3F3F3">
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Park budget appropriations</th>
+<td style="vertical-align: top; padding: 10px 14px">Park budget lines for 2017 through 2026</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Landscape maintenance roster</th>
+<td style="vertical-align: top; padding: 10px 14px">The September 2026 roster, which assigns landscape laborers to 26 maintenance areas</td>
+</tr>
+<tr style="background: #F3F3F3">
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Program registrations</th>
+<td style="vertical-align: top; padding: 10px 14px">Activities offered and enrollments. Enrollments are registrations, not people.</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Completed capital projects</th>
+<td style="vertical-align: top; padding: 10px 14px">2011 to 2026. The 2026 year is partial.</td>
+</tr>
+<tr style="background: #F3F3F3">
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Advisory council list</th>
+<td style="vertical-align: top; padding: 10px 14px">The District&#8217;s September 2026 list of park advisory councils</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Facility lists</th>
+<td style="vertical-align: top; padding: 10px 14px">Six facility types from the District website, read October 10, 2026. A listing says nothing about condition or hours.</td>
+</tr>
+<tr style="background: #F3F3F3">
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Capital plans and financial statements</th>
+<td style="vertical-align: top; padding: 10px 14px">The District&#8217;s five-year capital plans and audited financial statements</td>
+</tr>
+<tr>
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Residents, race, and ethnicity</th>
+<td style="vertical-align: top; padding: 10px 14px">2020 Census counts, for census tracts and for the half-mile area around parks</td>
+</tr>
+<tr style="background: #F3F3F3">
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Income and poverty</th>
+<td style="vertical-align: top; padding: 10px 14px">American Community Survey estimates, 2019 to 2023</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 8px 0 0; font-size: 13.5px; line-height: 1.45; color: #555555">Source: Chicago Park Equity 2026 Dataset, Release 1.7.5.</p>
+
+<div style="margin-top: 36px; border-left: 4px solid #FFC81E; padding: 4px 0 4px 21px; max-width: 68ch">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">From the data</p>
+<ul style="list-style: square; margin: 10px 0 0; padding: 0 0 0 22px; font-size: 17px; line-height: 1.5; display: flex; flex-direction: column; gap: 8px">
+<li>Half of the 617 parks are smaller than two acres. Eighteen parks hold 60 percent of the land. Lincoln Park alone covers 1,210 acres.</li>
+<li>The District&#8217;s list shows 3,164 completed capital projects from 2011 to 2026. Lincoln Park has the most, 134. Sixty parks have none.</li>
+<li>People signed up for park programs 394,550 times in 2019 and 127,494 times in 2020. In 2025 the count was 355,710.</li>
+</ul>
+</div>
+
+<div style="margin-top: 44px; border-top: 3px solid #000000; padding-top: 14px">
+<h3 style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2; text-wrap: balance">Companion dataset: Chicago Parks Within Reach 2026, Version 1.0</h3>
+<p style="margin: 10px 0 0; max-width: 68ch">Within Reach measures walking access. Part A, Parkland Access, follows the pedestrian network from every inhabited 2020 census block to each park&#8217;s entrances. Part B, Recreational Amenity Access, measures the walk to pools, fitness centers, and dog areas. Part B is preliminary.</p>
+<p style="margin: 10px 0 0; max-width: 68ch">Within Reach is open to everyone with no sign-up, under OpenStreetMap&#8217;s license, the Open Database License.</p>
+<p style="margin: 8px 0 0; font-size: 13.5px; line-height: 1.45; color: #555555">Map data &#169; OpenStreetMap contributors (ODbL).</p>
+</div>
+</div>
+</section>
+
+<section id="get">
+<div style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 34px clamp(16px, 4vw, 48px) 30px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 22px">
+<span aria-hidden="true" style="flex: none; width: 76px; height: 76px; background: #F26A1B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 52px; line-height: 1">2</span>
+<div style="flex: 1 1 300px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Part 2 · Get the data</p>
+<h2 style="position: relative; margin: 8px 0 0; font-size: clamp(40px, 6vw, 68px); line-height: 1">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">How to Request the Data</span>
+<span aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 0.04em 0.116em">
+<img src="assets/img/type-how-to-request-white.svg" alt="" style="display: block; flex: none; width: 4.592em; max-width: 100%; height: auto">
+<img src="assets/img/type-the-data-white.svg" alt="" style="display: block; flex: none; width: 2.541em; max-width: 100%; height: auto">
+</span>
+</h2>
+</div>
+<p style="flex-basis: 100%; margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: 19px; line-height: 1.35; max-width: 60ch">The data are open to those who register.</p>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 44px clamp(16px, 4vw, 48px) 64px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 36px 48px">
+<div style="flex: 999 1 420px; min-width: 0">
+<p style="margin: 0; max-width: 62ch">Release 1.7.5 is kept at Harvard Dataverse under a permanent DOI. The DOI always points to the same files.</p>
+<p style="margin: 16px 0 0; max-width: 62ch">To get the files, ask for access at the DOI and answer the registration questions. Seven rules cover who gets the data, what you tell Nur Lab, and how a request is handled.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://doi.org/10.7910/DVN/RQGCM9" style="display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 48px; padding: 0 24px; background: #000000; color: #FFFFFF; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none">Request access at Harvard Dataverse</a>
+</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; background: #000000; color: #FFFFFF; border-left: 4px solid #FFC81E; padding: 22px 24px 24px 21px">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase; color: #FFC81E">Current release</p>
+<p style="margin: 12px 0 0; font-size: 112px; line-height: 1"><img src="assets/img/type-num-1-7-5-white.svg" alt="1.7.5" style="display: block; width: 1.243em; max-width: 100%; height: auto"></p>
+<p style="margin: 2px 0 0; font-size: 17px; line-height: 1.45">is the distribution version. Earlier releases are superseded.</p>
+</div>
+</div>
+
+<div style="margin-top: 52px">
+<h3 style="margin: 0 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Who gets the data</h3>
+<ol style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 40px">
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 1</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Everyone who identifies themselves gets the data.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Nur Lab does not approve or turn down a request because of who you are, who you work for, or what you plan to do.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 2</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Public agencies get the same access as everyone else.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">This includes the Chicago Park District and any other agency whose records are in the dataset.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 3</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Some things need no sign-up.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">The codebook, the methods note, the corrections log, and the tables behind every number Nur Lab publishes are open to anyone.</p>
+</li>
+</ol>
+<h3 style="margin: 52px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">What you tell Nur Lab</h3>
+<ol style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 40px">
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 4</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">A request has five parts.</h4>
+<ul style="list-style: disc; margin: 8px 0 0; padding: 0 0 0 20px; font-size: 17px; line-height: 1.5">
+<li>Your full name.</li>
+<li>Your employer, school, or organization. Write &#8220;none&#8221; if you are asking only for yourself.</li>
+<li>Your role there.</li>
+<li>An email that reaches you. Use your work or school email if you have one.</li>
+<li>One or two sentences on what you plan to do with the data.</li>
+</ul>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 5</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Name the organization you are asking for.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">If you are asking as part of your job, or your employer will use the data, list that employer. This holds even if you write from a personal email.</p>
+</li>
+</ol>
+<h3 style="margin: 52px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">How a request is handled</h3>
+<ol style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 40px">
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 6</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Nur Lab checks that the request is complete.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">A complete request has a full name, an organization or &#8220;none,&#8221; a working email, and a stated purpose.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 7</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Complete requests are filled as soon as possible.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">If something is missing, Nur Lab writes back and asks for it. An incomplete request is on hold, not denied.</p>
+</li>
+</ol>
+</div>
+
+<div style="margin-top: 44px; overflow-x: auto">
+<table style="width: 100%; min-width: 640px; border-collapse: collapse; font-size: 16.5px; line-height: 1.45">
+<thead>
+<tr style="background: #000000; color: #FFFFFF">
+<th scope="col" style="text-align: left; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Dataset</th>
+<th scope="col" style="text-align: left; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Version</th>
+<th scope="col" style="text-align: left; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Status</th>
+<th scope="col" style="text-align: left; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">DOI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Chicago Park Equity 2026 Dataset</th>
+<td style="vertical-align: top; padding: 10px 14px">Release 1.7.5</td>
+<td style="vertical-align: top; padding: 10px 14px">Current</td>
+<td style="vertical-align: top; padding: 10px 14px"><a href="https://doi.org/10.7910/DVN/RQGCM9">10.7910/DVN/RQGCM9</a></td>
+</tr>
+<tr style="background: #F3F3F3">
+<th scope="row" style="text-align: left; vertical-align: top; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 16px">Chicago Parks Within Reach 2026 Dataset</th>
+<td style="vertical-align: top; padding: 10px 14px">Version 1.0</td>
+<td style="vertical-align: top; padding: 10px 14px">Current. Part B is preliminary.</td>
+<td style="vertical-align: top; padding: 10px 14px"><a href="https://doi.org/10.7910/DVN/SFPWXZ">10.7910/DVN/SFPWXZ</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 8px 0 0; font-size: 13.5px; line-height: 1.45; color: #555555">Each new release gets its own DOI and a line in this table. Within Reach is open with no sign-up.</p>
+</div>
+</section>
+
+<section id="cite">
+<div style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 34px clamp(16px, 4vw, 48px) 30px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 22px">
+<span aria-hidden="true" style="flex: none; width: 76px; height: 76px; background: #D6202F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 52px; line-height: 1">3</span>
+<div style="flex: 1 1 300px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Part 3 · Cite</p>
+<h2 style="position: relative; margin: 8px 0 0; font-size: clamp(40px, 6vw, 68px); line-height: 1">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">How to Cite the Dataset</span>
+<span aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 0.04em 0.116em">
+<img src="assets/img/type-how-to-cite-white.svg" alt="" style="display: block; flex: none; width: 3.336em; max-width: 100%; height: auto">
+<img src="assets/img/type-the-dataset-white.svg" alt="" style="display: block; flex: none; width: 3.497em; max-width: 100%; height: auto">
+</span>
+</h2>
+</div>
+<p style="flex-basis: 100%; margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: 19px; line-height: 1.35; max-width: 60ch">Give the release number and the DOI, so a reader can find the same files.</p>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 44px clamp(16px, 4vw, 48px) 64px; box-sizing: border-box">
+<div style="background: #F3F3F3; padding: 22px 24px; max-width: 760px; box-sizing: border-box">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Suggested citation</p>
+<p style="margin: 10px 0 0; overflow-wrap: anywhere">Lyke, Sheldon Bernard, &amp; Nur Lab for the Study of the Civic Commons. (2026). <em>Chicago Park Equity 2026 Dataset</em> (Release 1.7.5) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/RQGCM9</p>
+</div>
+<p style="margin: 24px 0 0; max-width: 62ch">In running text, name it in full the first time: Chicago Park Equity 2026 Dataset, Release 1.7.5.</p>
+<div style="margin-top: 28px; border-left: 4px solid #D6202F; padding: 4px 0 4px 21px; max-width: 68ch">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">If you use the walking measures</p>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">Cite Chicago Parks Within Reach as well. It has its own DOI.</p>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Lyke, Sheldon Bernard, &amp; Nur Lab for the Study of the Civic Commons. (2026). <em>Chicago Parks Within Reach 2026 Dataset: Resident-Centered Analysis of Parkland and Recreational Amenity Access</em> (Version 1.0) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/SFPWXZ</p>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">Wherever Within Reach results appear, add this credit: Map data &#169; OpenStreetMap contributors (ODbL).</p>
+</div>
+</div>
+</section>
+
+<section id="terms">
+<div style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 34px clamp(16px, 4vw, 48px) 30px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 22px">
+<span aria-hidden="true" style="flex: none; width: 76px; height: 76px; background: #7DB928; color: #000000; display: flex; align-items: center; justify-content: center; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 52px; line-height: 1">4</span>
+<div style="flex: 1 1 300px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Part 4 · The rules</p>
+<h2 style="position: relative; margin: 8px 0 0; font-size: clamp(40px, 6vw, 68px); line-height: 1">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">What Each Side Agrees To</span>
+<span aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 0.04em 0.116em">
+<img src="assets/img/type-what-each-side-white.svg" alt="" style="display: block; flex: none; width: 4.428em; max-width: 100%; height: auto">
+<img src="assets/img/type-agrees-to-white.svg" alt="" style="display: block; flex: none; width: 2.846em; max-width: 100%; height: auto">
+</span>
+</h2>
+</div>
+<p style="flex-basis: 100%; margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: 19px; line-height: 1.35; max-width: 60ch">You agree to nine rules when you register. Nur Lab agrees to two.</p>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 44px clamp(16px, 4vw, 48px) 64px; box-sizing: border-box">
+<p style="margin: 0; max-width: 62ch">These rules cover the files Nur Lab compiles and releases, starting with the Chicago Park Equity 2026 Dataset, Release 1.7.5.</p>
+<p style="margin: 16px 0 0; max-width: 62ch">The records underneath are public. Anyone can ask the Chicago Park District or the Census Bureau for them, and nothing here limits that. The rules apply to the work Nur Lab added: the linking, the cleaning, the measures Nur Lab built, and the documentation.</p>
+<div style="margin-top: 48px">
+<h3 style="margin: 0 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">What you agree to</h3>
+<ol style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 40px">
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 8</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Be who you say you are.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Register under your own name and your real employer.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 9</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Keep the files with your project.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">You may share them with people who work or study with you on the project you described. They follow these rules, and you answer for them. Everyone else registers for a copy.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 10</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Publish what you make, not the files.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Tables, charts, maps, and findings made from the data are yours to publish. Do not post the files, or a copy large enough to stand in for them.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 11</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Cite the release.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Give the dataset name, the release number, and the DOI in anything you publish or present.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 12</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Send Nur Lab a link.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">When you publish something that uses the data, send a link to <a href="mailto:slyke@luc.edu">slyke@luc.edu</a> and to <a href="mailto:data@nurcommons.org">data@nurcommons.org</a>.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 13</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Speak for yourself.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Your findings are yours. Do not present them as findings of Nur Lab or of Loyola University Chicago.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 14</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Report errors.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">If you find one, write with the table, the park, and the value.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 15</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Take the data as it is.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Nur Lab checks its work and fixes errors in new releases. It does not promise the data are free of error or right for your purpose.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 16</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Your registration is not private.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">Nur Lab may use, publish, or share what you tell it when you register, including your name and organization.</p>
+</li>
+</ol>
+<h3 style="margin: 52px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">What Nur Lab agrees to</h3>
+<ol style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 40px">
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 17</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Never change a release after it is published.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">A fix becomes a new release with a new number and its own DOI. Every confirmed correction and every advisory is logged in public, with its date and the release it affects.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 18</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Apply these rules the same way to everyone.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">If the rules change, Nur Lab posts the new version with its date. The rules in force when you registered apply to the copy you received.</p>
+</li>
+</ol>
+<h3 style="margin: 52px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">If the rules are broken</h3>
+<ol style="list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px 40px">
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 19</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Permission ends.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">If you break these rules, your permission to use the files ends, and Nur Lab may turn down later requests from you.</p>
+</li>
+<li style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Rule 20</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">A false registration may be made public.</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere">If the data were obtained under a false name or a hidden employer, Nur Lab may say so publicly.</p>
+</li>
+</ol>
+</div>
+<div style="margin-top: 44px; border-left: 4px solid #7DB928; padding: 4px 0 4px 21px; max-width: 68ch">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Chicago Parks Within Reach</p>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">Chicago Parks Within Reach is not under these rules. It is open to everyone with no sign-up, under OpenStreetMap&#8217;s license, the Open Database License.</p>
+</div>
+<p style="margin: 28px 0 0; font-size: 13.5px; line-height: 1.45; color: #555555">These rules take effect when Release 1.7.5 is published.</p>
+</div>
+</section>
+
+<section id="requests">
+<div style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 34px clamp(16px, 4vw, 48px) 30px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px 22px">
+<span aria-hidden="true" style="flex: none; width: 76px; height: 76px; background: #6B2E8F; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 52px; line-height: 1">5</span>
+<div style="flex: 1 1 300px; min-width: 0">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Part 5 · Questions and corrections</p>
+<h2 style="position: relative; margin: 8px 0 0; font-size: clamp(40px, 6vw, 68px); line-height: 1">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Where to Write</span>
+<span aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 0.04em 0.116em">
+<img src="assets/img/type-where-to-write-white.svg" alt="" style="display: block; flex: none; width: 4.463em; max-width: 100%; height: auto">
+</span>
+</h2>
+</div>
+<p style="flex-basis: 100%; margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: 19px; line-height: 1.35; max-width: 60ch; overflow-wrap: anywhere">Write to both <a href="mailto:slyke@luc.edu" style="color: #FFFFFF">slyke@luc.edu</a> and <a href="mailto:data@nurcommons.org" style="color: #FFFFFF">data@nurcommons.org</a>.</p>
+</div>
+</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 44px clamp(16px, 4vw, 48px) 72px; box-sizing: border-box">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px 40px">
+<div style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<h3 style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Other requests</h3>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">Working files and releases in progress are not part of the public release. Ask in writing. Nur Lab decides these case by case.</p>
+</div>
+<div style="border-top: 3px solid #000000; padding-top: 14px; min-width: 0">
+<h3 style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Corrections</h3>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">If you find an error, write with the table, the park, and the value. Every confirmed correction and every advisory is logged below, with its date and the release it affects.</p>
+</div>
+</div>
+
+<div style="margin-top: 40px; overflow-x: auto">
+<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16.5px; line-height: 1.45">
+<caption style="caption-side: top; text-align: left; padding: 0 0 10px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase">Corrections log</caption>
+<thead>
+<tr style="background: #000000; color: #FFFFFF">
+<th scope="col" style="text-align: left; padding: 10px 14px; width: 22%; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Date</th>
+<th scope="col" style="text-align: left; padding: 10px 14px; width: 22%; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Release</th>
+<th scope="col" style="text-align: left; padding: 10px 14px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase">Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="3" style="padding: 12px 14px; color: #555555">No corrections have been logged for Release 1.7.5.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div style="margin-top: 40px">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">Advisories</p>
+<div style="margin-top: 10px; border-top: 3px solid #000000; padding-top: 14px">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">November 13, 2026 &#183; Release 1.7.5</p>
+<h4 style="margin: 6px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Research Advisory 01: Landscape maintenance acreage</h4>
+<p style="margin: 6px 0 0; font-size: 17px; line-height: 1.5; max-width: 68ch">The acreage in Modules 15, 15b, and 15c counts only parkland assigned to a maintenance area in the District&#8217;s September 2026 roster. Eight sites, 712.51 acres in all, are on no maintenance area in that roster. Do not add their acres to any area&#8217;s total. The acres per laborer figures rest on this acreage. No data file is changed. The full advisory is posted with the release.</p>
+</div>
+</div>
+
+<div style="margin-top: 36px; border-left: 4px solid #6B2E8F; padding: 4px 0 4px 21px; max-width: 68ch">
+<p style="margin: 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; line-height: 1.2; letter-spacing: 0.17em; text-transform: uppercase">A different dataset</p>
+<p style="margin: 8px 0 0; font-size: 17px; line-height: 1.5">The Park Roots Facilities Audit 2026 Dataset is held by Friends of the Parks. Requests for it go to Friends of the Parks.</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1120px; margin: 0 auto; padding: 36px clamp(16px, 4vw, 48px) 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px">
+<div style="min-width: 0">
+<img src="assets/img/nur-lab-wordmark-white.svg" alt="Nur Lab" style="display: block; height: 22px; width: auto">
+<p style="margin: 14px 0 0; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 400; font-size: 13px; line-height: 1.4; color: #D2D2D2">Nur Lab for the Study of the Civic Commons · Loyola University Chicago School of Law</p>
+</div>
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 28px">
+<a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Home</a>
+<a href="about.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">About</a>
+<a href="#requests" style="display: inline-flex; align-items: center; min-height: 44px; font-family: Jost, 'Century Gothic', Futura, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 0.17em; text-transform: uppercase; color: #FFFFFF; text-decoration: none">Contact</a>
+</nav>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
